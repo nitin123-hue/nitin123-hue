@@ -1,52 +1,21 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Nitin — Software Developer, Backend Engineering and Applied AI">
 
-# Hi, I'm Nitin 👋
+I'm a computer science student who builds Python APIs and experiments with natural language processing. I’m especially interested in how search systems rank results and how to explain why a match was chosen.
 
-### Aspiring Software Developer · Python & Backend · Applied AI
+### Featured project
 
-Computer Science student building practical software with clean APIs, data-driven features and a focus on learning by doing.
+**[CodeMaster · Online coding platform](https://github.com/nitin123-hue/Online-coding-platform-)**
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-[![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)](https://github.com/topics/sql)
+Find a problem by difficulty and solve it in a browser editor with support for Python, C++, Java and JavaScript. The project pairs a React and TypeScript interface with a Node.js and Express API.
 
-</div>
+[View the source archive ↗](https://github.com/nitin123-hue/Online-coding-platform-/blob/main/project-bolt-sb1-bvldvj5n.zip) &nbsp; · &nbsp; [All public repositories ↗](https://github.com/nitin123-hue?tab=repositories)
 
----
+### Tools I use
 
-## About me
-
-- 🎓 Computer Science student interested in software development and AI engineering.
-- 🛠️ Building Python applications, REST APIs and data-driven tools.
-- 🧠 Learning machine learning, natural language processing and modern LLM systems.
-- 📈 Strengthening problem-solving, testing and software design skills.
-
-## Technical toolkit
-
-| Area | Tools & concepts |
-| :--- | :--- |
-| **Programming** | Python, C++ |
-| **Backend** | FastAPI, REST APIs, JSON, HTTP |
-| **Data & ML** | NumPy, pandas, scikit-learn, SQLite |
-| **NLP** | Tokenization, TF-IDF, Word2Vec, semantic similarity |
-| **Application development** | Streamlit, Git, GitHub, Docker |
-| **Currently learning** | LLMs, RAG, LangChain, LangGraph |
-
-## What I'm building toward
-
-- **Backend engineering:** reliable APIs, authentication and database-backed services.
-- **Applied AI:** explainable NLP workflows and useful ML-powered applications.
-- **Software engineering:** modular code, thoughtful documentation and automated tests.
-
-## Explore my work
-
-Browse my [public repositories](https://github.com/nitin123-hue?tab=repositories) for projects and experiments.
+**Backend** &nbsp; `Python` `FastAPI` `SQL` `SQLite`  
+**Machine learning** &nbsp; `NumPy` `pandas` `scikit-learn` `Word2Vec`  
+**Development** &nbsp; `Git` `Docker` `Streamlit`
 
 ---
 
-<div align="center">
-
-**Build. Learn. Improve. Repeat.**
-
-</div>
+**Currently exploring** &nbsp; How embeddings and keyword search retrieve different answers to the same question.
