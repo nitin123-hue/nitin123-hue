@@ -1,8 +1,14 @@
 <img src="./assets/ai-network.svg" width="100%" alt="Nitin — AI/ML Engineering and Natural Language Processing">
 
-I’m a computer science student focused on **machine learning and natural language processing**. I build tools that help people navigate codebases, connect data across scientific tables and understand how résumés match job descriptions.
+I’m a computer science student focused on **machine learning and natural language processing**. I build tools that help people trace a news claim to its source, find answers in code and connect data across scientific tables.
 
 ### Selected projects
+
+**TruthLens · News classification and claim verification**
+
+I built a news analyzer that searches published fact-checks and highlights the phrases behind a model’s prediction. I indexed 88,666 reviews in SQLite and compared three classifiers using TF-IDF features.
+
+My linear SVM reached **95.37% accuracy on held-out WELFake articles** and **44.43% on short LIAR claims**. That gap shaped the design. TruthLens bases its verdict on sources and shows the writing-style prediction separately.
 
 **AI Repository Doctor · Retrieval-augmented generation (RAG)**
 
@@ -29,7 +35,7 @@ I built a React and FastAPI app where learners write code in the browser, test i
 ### ML toolkit
 
 **Data analysis** &nbsp; `Python` `NumPy` `pandas`  
-**Modeling** &nbsp; `scikit-learn` `PyTorch` `Logistic regression`  
+**Modeling** &nbsp; `scikit-learn` `PyTorch` `Logistic regression` `Linear SVM`  
 **NLP** &nbsp; `TF-IDF` `Word2Vec` `Cosine similarity`  
 **Retrieval** &nbsp; `Embeddings` `ChromaDB` `RAG`  
 **Evaluation** &nbsp; `Precision` `Recall` `F1 score`
