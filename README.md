@@ -1,21 +1,22 @@
-<img src="./assets/header.svg" width="100%" alt="Nitin — Software Developer, Backend Engineering and Applied AI">
+<img src="./assets/ai-network.svg" width="100%" alt="Nitin — AI/ML Engineering and Natural Language Processing">
 
-I'm a computer science student who builds Python APIs and experiments with natural language processing. I’m especially interested in how search systems rank results and how to explain why a match was chosen.
+I’m a computer science student focused on **machine learning and natural language processing**. I build systems that compare text, rank matches and show which words or skills influenced the result.
 
-### Featured project
+### Project spotlight · Résumé matching
 
-**[CodeMaster · Online coding platform](https://github.com/nitin123-hue/Online-coding-platform-)**
+I built a Python tool that compares résumés with job descriptions. It extracts skills, measures text similarity with TF-IDF and Word2Vec, and shows the evidence behind each match.
 
-Find a problem by difficulty and solve it in a browser editor with support for Python, C++, Java and JavaScript. The project pairs a React and TypeScript interface with a Node.js and Express API.
+For example, a job description might ask for **Kubernetes** while a résumé says **K8s**. The tool maps both terms to the same skill before scoring the match.
 
-[View the source archive ↗](https://github.com/nitin123-hue/Online-coding-platform-/blob/main/project-bolt-sb1-bvldvj5n.zip) &nbsp; · &nbsp; [All public repositories ↗](https://github.com/nitin123-hue?tab=repositories)
+### ML toolkit
 
-### Tools I use
-
-**Backend** &nbsp; `Python` `FastAPI` `SQL` `SQLite`  
-**Machine learning** &nbsp; `NumPy` `pandas` `scikit-learn` `Word2Vec`  
-**Development** &nbsp; `Git` `Docker` `Streamlit`
+**Data analysis** &nbsp; `Python` `NumPy` `pandas`  
+**Modeling** &nbsp; `scikit-learn` `PyTorch` `Logistic regression`  
+**NLP** &nbsp; `TF-IDF` `Word2Vec` `Cosine similarity`  
+**Evaluation** &nbsp; `Precision` `Recall` `F1 score`
 
 ---
 
-**Currently exploring** &nbsp; How embeddings and keyword search retrieve different answers to the same question.
+**Currently exploring** &nbsp; How retrieval-augmented generation (RAG) uses embeddings to find relevant passages for a language model.
+
+[Explore my public repositories ↗](https://github.com/nitin123-hue?tab=repositories)
