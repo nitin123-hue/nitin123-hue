@@ -20,6 +20,12 @@ I built a Python tool that compares résumés with job descriptions. It extracts
 
 For example, the tool recognizes **K8s** and **Kubernetes** as the same skill before scoring a match.
 
+**[Online Coding Platform](https://github.com/nitin123-hue/Online-Coding-Platform) · Programming practice**
+
+I built a React and FastAPI app where learners write code in the browser, test it against examples and submit it for grading. Each submission runs seven checks, including a generated case. Learners can ask for a hint, review past attempts and compete in weekly contests.
+
+[Browse the editor](https://github.com/nitin123-hue/Online-Coding-Platform/blob/main/src/components/Workspace.tsx) · [See how grading works](https://github.com/nitin123-hue/Online-Coding-Platform/blob/main/server/judge.py)
+
 ### ML toolkit
 
 **Data analysis** &nbsp; `Python` `NumPy` `pandas`  
