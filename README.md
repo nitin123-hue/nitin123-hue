@@ -1,12 +1,18 @@
 <img src="./assets/ai-network.svg" width="100%" alt="Nitin — AI/ML Engineering and Natural Language Processing">
 
-I’m a computer science student focused on **machine learning and natural language processing**. I build systems that compare text, rank matches and show which words or skills influenced the result.
+I’m a computer science student focused on **machine learning and natural language processing**. I work on extracting structured data from scientific tables and explaining how text matches are ranked.
 
-### Project spotlight · Résumé matching
+### Selected projects
+
+**MatGraph Extractor · Materials informatics**
+
+Our team built a tool that connects a material’s composition in one scientific table to its measured properties in another. I worked on the SQLite database, the interactive knowledge graph and the Streamlit dashboard. In the demo, you can search for a titanium alloy and trace its yield strength back to the table that reported it.
+
+**Résumé matching · Natural language processing**
 
 I built a Python tool that compares résumés with job descriptions. It extracts skills, measures text similarity with TF-IDF and Word2Vec, and shows the evidence behind each match.
 
-For example, a job description might ask for **Kubernetes** while a résumé says **K8s**. The tool maps both terms to the same skill before scoring the match.
+For example, the tool recognizes **K8s** and **Kubernetes** as the same skill before scoring a match.
 
 ### ML toolkit
 
