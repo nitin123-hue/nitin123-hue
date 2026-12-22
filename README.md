@@ -28,3 +28,9 @@ That gap is why I show the writing-style score separately. For the verdict, I bu
 **Modeling** &nbsp; Python · pandas · NumPy · scikit-learn · PyTorch  
 **Retrieval** &nbsp; TF-IDF · embeddings · cosine similarity · ChromaDB  
 **Evaluation** &nbsp; Baselines · error analysis · cross-dataset testing · [Design notes](https://github.com/nitin123-hue/TruthLens/blob/main/docs/model-design.md)
+
+## Contribution arcade
+
+<img src="./assets/commit-rover.svg" width="100%" alt="Animated robot collecting active squares from my GitHub contribution calendar">
+
+<sub>An animated snapshot of my contribution calendar from 22 December 2026.</sub>
