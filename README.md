@@ -4,11 +4,13 @@ I’m a computer science student focused on **machine learning and natural langu
 
 ### Selected projects
 
-**TruthLens · News classification and claim verification**
+**[TruthLens](https://github.com/nitin123-hue/TruthLens) · News classification and claim verification**
 
 I built a news analyzer that searches published fact-checks and highlights the phrases behind a model’s prediction. I indexed 88,666 reviews in SQLite and compared three classifiers using TF-IDF features.
 
-My linear SVM reached **95.37% accuracy on held-out WELFake articles** and **44.43% on short LIAR claims**. That gap shaped the design. TruthLens bases its verdict on sources and shows the writing-style prediction separately.
+My linear SVM reached **95.37% accuracy on held-out WELFake articles** and **44.43% on short LIAR claims**. That gap is why TruthLens bases its verdict on sources and shows the writing-style prediction separately.
+
+[See the demo](https://github.com/nitin123-hue/TruthLens#one-claim-three-outcomes) · [Browse the code](https://github.com/nitin123-hue/TruthLens/tree/main/app) · [Review model results](https://github.com/nitin123-hue/TruthLens#machine-learning-results)
 
 **AI Repository Doctor · Retrieval-augmented generation (RAG)**
 
