@@ -1,47 +1,30 @@
-<img src="./assets/ai-network.svg" width="100%" alt="Nitin — AI/ML Engineering and Natural Language Processing">
+<img src="./assets/retrieval.svg" width="100%" alt="Nitin · AI, machine learning and natural language processing">
 
-I’m a computer science student focused on **machine learning and natural language processing**. I build tools that help people trace a news claim to its source, find answers in code and connect data across scientific tables.
+I’m Nitin, a computer science student building **NLP and search tools**. My projects help people trace answers back to the original news report, code snippet or scientific table.
 
-### Selected projects
+**Open to AI/ML roles** &nbsp; · &nbsp; [Browse my repositories](https://github.com/nitin123-hue?tab=repositories)
 
-**[TruthLens](https://github.com/nitin123-hue/TruthLens) · News classification and claim verification**
+## [TruthLens](https://github.com/nitin123-hue/TruthLens) · News analysis
 
-I built a news analyzer that searches published fact-checks and highlights the phrases behind a model’s prediction. I indexed 88,666 reviews in SQLite and compared three classifiers using TF-IDF features.
+<a href="https://github.com/nitin123-hue/TruthLens#one-claim-three-outcomes"><img align="right" width="39%" src="https://raw.githubusercontent.com/nitin123-hue/TruthLens/main/docs/analyzer.png" alt="TruthLens analyzer with text, URL and CSV inputs"></a>
 
-My linear SVM reached **95.37% accuracy on held-out WELFake articles** and **44.43% on short LIAR claims**. That gap is why TruthLens bases its verdict on sources and shows the writing-style prediction separately.
+**Can a news classifier tell if a claim is true?** I compared three models on 59,498 articles. My linear SVM reached **95.37% accuracy** on held-out WELFake articles, but only **44.43%** on short claims from LIAR.
 
-[See the demo](https://github.com/nitin123-hue/TruthLens#one-claim-three-outcomes) · [Browse the code](https://github.com/nitin123-hue/TruthLens/tree/main/app) · [Review model results](https://github.com/nitin123-hue/TruthLens#machine-learning-results)
+That gap is why I show the writing-style score separately. For the verdict, I built an evidence search and indexed **88,666 published fact-checks** in SQLite.
 
-**AI Repository Doctor · Retrieval-augmented generation (RAG)**
+[Chandrayaan-3 walkthrough](https://github.com/nitin123-hue/TruthLens#one-claim-three-outcomes) &nbsp; · &nbsp; [Training code](https://github.com/nitin123-hue/TruthLens/blob/main/scripts/train.py) &nbsp; · &nbsp; [Model results](https://github.com/nitin123-hue/TruthLens#machine-learning-results)
 
-Aakash Gulia and I built a debugging assistant that retrieves relevant code from ChromaDB so a language model can answer questions about a repository. It also uses Git history to identify which functions changed and which tests to run.
+## More projects
 
-In our sample store, you can ask *“Does the HOLIDAY25 discount change the amount used to calculate tax?”* and check the answer against the order service.
+| Project | What I built |
+| --- | --- |
+| **AI Repository Doctor** <br> `RAG` `ChromaDB` | Aakash Gulia and I built a debugging assistant that retrieves relevant code and uses Git history to identify changes and affected tests. |
+| **HireIQ** <br> `PyTorch` `Word2Vec` | I combined TF-IDF and Word2Vec to compare résumés with job descriptions. The tool shows which skills matched and recognizes aliases like *K8s* and *Kubernetes*. |
+| **MatGraph Extractor** <br> `SQLite` `Streamlit` | I worked on our team’s database, knowledge graph and dashboard. Users can trace an alloy’s yield strength back to its source table. |
+| **[Online Coding Platform](https://github.com/nitin123-hue/Online-Coding-Platform)** <br> `FastAPI` `React` | I built a browser editor and an [automated judge](https://github.com/nitin123-hue/Online-Coding-Platform/blob/main/server/judge.py) that checks each solution against two examples, four edge cases and one generated test. |
 
-**MatGraph Extractor · Materials informatics**
+## How I work
 
-Our team built a tool that connects a material’s composition in one scientific table to its measured properties in another. I worked on the SQLite database, the interactive knowledge graph and the Streamlit dashboard. In the demo, you can search for a titanium alloy and trace its yield strength back to the table that reported it.
-
-**Résumé matching · Natural language processing**
-
-I built a Python tool that compares résumés with job descriptions. It extracts skills, measures text similarity with TF-IDF and Word2Vec, and shows the evidence behind each match.
-
-For example, the tool recognizes **K8s** and **Kubernetes** as the same skill before scoring a match.
-
-**[Online Coding Platform](https://github.com/nitin123-hue/Online-Coding-Platform) · Programming practice**
-
-I built a React and FastAPI app where learners write code in the browser, test it against examples and submit it for grading. Each submission runs seven checks, including a generated case. Learners can ask for a hint, review past attempts and compete in weekly contests.
-
-[Browse the editor](https://github.com/nitin123-hue/Online-Coding-Platform/blob/main/src/components/Workspace.tsx) · [See how grading works](https://github.com/nitin123-hue/Online-Coding-Platform/blob/main/server/judge.py)
-
-### ML toolkit
-
-**Data analysis** &nbsp; `Python` `NumPy` `pandas`  
-**Modeling** &nbsp; `scikit-learn` `PyTorch` `Logistic regression` `Linear SVM`  
-**NLP** &nbsp; `TF-IDF` `Word2Vec` `Cosine similarity`  
-**Retrieval** &nbsp; `Embeddings` `ChromaDB` `RAG`  
-**Evaluation** &nbsp; `Precision` `Recall` `F1 score`
-
----
-
-[Explore my public repositories ↗](https://github.com/nitin123-hue?tab=repositories)
+**Modeling** &nbsp; Python · pandas · NumPy · scikit-learn · PyTorch  
+**Retrieval** &nbsp; TF-IDF · embeddings · cosine similarity · ChromaDB  
+**Evaluation** &nbsp; Baselines · error analysis · cross-dataset testing · [Design notes](https://github.com/nitin123-hue/TruthLens/blob/main/docs/model-design.md)
