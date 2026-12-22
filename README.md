@@ -1,8 +1,14 @@
 <img src="./assets/ai-network.svg" width="100%" alt="Nitin — AI/ML Engineering and Natural Language Processing">
 
-I’m a computer science student focused on **machine learning and natural language processing**. I work on extracting structured data from scientific tables and explaining how text matches are ranked.
+I’m a computer science student focused on **machine learning and natural language processing**. I build tools that help people navigate codebases, connect data across scientific tables and understand how résumés match job descriptions.
 
 ### Selected projects
+
+**AI Repository Doctor · Retrieval-augmented generation (RAG)**
+
+Aakash Gulia and I built a debugging assistant that retrieves relevant code from ChromaDB so a language model can answer questions about a repository. It also uses Git history to identify which functions changed and which tests to run.
+
+In our sample store, you can ask *“Does the HOLIDAY25 discount change the amount used to calculate tax?”* and check the answer against the order service.
 
 **MatGraph Extractor · Materials informatics**
 
@@ -19,10 +25,9 @@ For example, the tool recognizes **K8s** and **Kubernetes** as the same skill be
 **Data analysis** &nbsp; `Python` `NumPy` `pandas`  
 **Modeling** &nbsp; `scikit-learn` `PyTorch` `Logistic regression`  
 **NLP** &nbsp; `TF-IDF` `Word2Vec` `Cosine similarity`  
+**Retrieval** &nbsp; `Embeddings` `ChromaDB` `RAG`  
 **Evaluation** &nbsp; `Precision` `Recall` `F1 score`
 
 ---
-
-**Currently exploring** &nbsp; How retrieval-augmented generation (RAG) uses embeddings to find relevant passages for a language model.
 
 [Explore my public repositories ↗](https://github.com/nitin123-hue?tab=repositories)
