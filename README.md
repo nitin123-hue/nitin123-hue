@@ -2,7 +2,7 @@
 
 I’m Nitin, a computer science student building **NLP and search tools**. My projects help people trace answers back to the original news report, code snippet or scientific table.
 
-**Open to AI/ML roles** &nbsp; · &nbsp; [Browse my repositories](https://github.com/nitin123-hue?tab=repositories)
+**Open to AI/ML roles** &nbsp; · &nbsp; [Portfolio source](https://github.com/nitin123-hue/Nitin-Portfolio) &nbsp; · &nbsp; [Browse my repositories](https://github.com/nitin123-hue?tab=repositories)
 
 ## [TruthLens](https://github.com/nitin123-hue/TruthLens) · News analysis
 
